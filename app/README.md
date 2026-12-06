@@ -10,6 +10,13 @@ files with additive M3.1 clips into `app/.build/DeskLoaf.app` in this worktree.
 open app/.build/DeskLoaf.app
 ```
 
+**If macOS won't open DeskLoaf:** The app is signed locally, not notarized by
+Apple. If you built it yourself from this repository and macOS says it can't
+verify the developer, try opening it once, then go to **System Settings →
+Privacy & Security → Open Anyway**. This exception is for this app only. If
+macOS says the app is damaged or may harm your Mac, don't override the warning.
+See [Apple's official instructions](https://support.apple.com/en-us/102445).
+
 ## Menu controls
 
 - **Autonomous Mode** starts enabled with fresh preferences. The pet rests
