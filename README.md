@@ -19,6 +19,17 @@ open app/.build/DeskLoaf.app
 
 Use **Demo Mode** in the menu bar to preview the included animations. This is a source build for the current Mac architecture, signed locally, not a notarized downloadable app. See [app controls and build details](app/README.md).
 
+### Animations tested with Yoko
+
+| Set | What's in the demo | For your own pet |
+| --- | --- | --- |
+| Core | Seated idle, walking left, walking right | Required |
+| Sitting and walking transitions | Stand up before walking and sit down afterward, facing either direction | Optional |
+| Resting poses and transitions | Loaf (paws tucked under), curled-up sleep, and transitions between sitting, loafing, and sleeping | Optional |
+| Expressive movements | Stretch and yawn | Optional |
+
+Try these in **Demo Mode**, or use the **Animation** menu to pick a pose or movement. When making your own pet, start with the three core clips and choose extras that suit how your animal actually moves. You can skip the transitions.
+
 ## Make your own pet
 Start with [the production skill](SKILL.md). Use your own photos privately, or start from a written description. The minimum is seated idle and walking left/right. Stand-up and sit-down transitions are optional. Animation generation is a separate preparation step; the macOS app does not include an image generator or need an LLM to run. See the [repository map](REPO_MAP.md) for maintenance and production routes.
 
