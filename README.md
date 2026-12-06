@@ -20,9 +20,15 @@ Use **Demo Mode** in the menu bar to preview the included animations. This is a 
 ## Make your own pet
 Start with [the production skill](SKILL.md). Use your own photos privately, or start from a written description. The minimum is seated idle and walking left/right. Stand-up and sit-down transitions are optional. Animation generation is a separate preparation step; the macOS app does not include an image generator or need an LLM to run. See the [repository map](REPO_MAP.md) for maintenance and production routes.
 
+### Which setup should I use?
+
+- **To design and build on your Mac:** Use a Work or Codex session with access to your Mac's files and terminal. You'll need the macOS prerequisites listed under [Try Yoko](#try-yoko). To generate artwork in the same session, check that your agent also has an image-generation tool.
+- **To explore the design first:** A regular chat can help with character ideas, prompts, and previews if it has an image tool. Without access to a Mac, it can't build or launch the macOS app.
+- **Which model?** A lightweight coding model is usually enough for setup and packaging. If available, start with GPT-6 Luna at medium reasoning and switch to GPT-6.2 Sol at medium reasoning if you get stuck. For artwork, access to a suitable image tool matters more than the coding model.
+
 ### Starter prompt for an AI agent
 
-Copy this into an AI agent with image generation and access to your Mac, if you want it to build the app for you:
+Copy and paste this into your agent:
 
 ```text
 Help me make a custom macOS desktop pet with DeskLoaf:
