@@ -22,9 +22,9 @@ Start with [the production skill](SKILL.md). Use your own photos privately, or s
 
 ### Which setup should I use?
 
-- **To design and build on your Mac:** Use a Work or Codex session with access to your Mac's files and terminal. You'll need the macOS prerequisites listed under [Try Yoko](#try-yoko). To generate artwork in the same session, check that your agent also has an image-generation tool.
-- **To explore the design first:** A regular chat can help with character ideas, prompts, and previews if it has an image tool. Without access to a Mac, it can't build or launch the macOS app.
-- **Which model?** A lightweight coding model is usually enough for setup and packaging. If available, start with GPT-6 Luna at medium reasoning and switch to GPT-6.2 Sol at medium reasoning if you get stuck. For artwork, access to a suitable image tool matters more than the coding model.
+- **To build the app:** Run the build commands on a Mac. Use a Work or Codex session with Mac terminal access, or run Claude Code locally on your Mac. If you use Cowork or a cloud session, access to a Mac folder alone is not enough: check that it can run commands on your Mac. A Linux-only session cannot build the app. See the prerequisites under [Try Yoko](#try-yoko).
+- **To design the character:** A regular chat can help with ideas and prompts. For artwork, use an agent with an image-generation tool or [generate the PNGs separately](SKILL.md#bring-your-own-artwork) and bring them back to the agent. Claude can review images, but don't assume it has a sprite-generation tool connected.
+- **Which model?** Start with an economical coding model for setup, processing, and packaging. Move to a stronger model if it gets stuck. For artwork, access to a suitable image-generation tool matters more than the coding model.
 
 ### Starter prompt for an AI agent
 
@@ -34,7 +34,7 @@ Copy and paste this into your agent:
 Help me make a custom macOS desktop pet with DeskLoaf:
 https://github.com/freakme83/deskloaf
 
-Read SKILL.md and follow Route A. Start by asking for reference photos or a written description. Keep any photos out of Git and ask before sending them to an external service. Start with seated idle and walking in both directions; ask once whether I want optional stand-up and sit-down transitions. Show me the character design and a GIF for each animation, and wait for my approval at each stage. Then build a separate app without replacing an existing one. If you lack image generation or Mac access, tell me what you can complete and what you cannot.
+Read SKILL.md and follow Route A. Start by asking for reference photos or a written description. Keep private photos, videos, and other inputs in a folder outside this repo. Ask before sharing them with any cloud service. Start with seated idle and walking in both directions; ask once whether I want optional stand-up and sit-down transitions. Show me the character design and a GIF for each animation, and wait for my approval at each stage. Before building, check that commands run on macOS and that python3 --version is 3.10 or newer. Ask before installing software or developer tools. Build a separate app without replacing an existing one. If you lack image generation or Mac access, tell me what you can complete and what you cannot.
 ```
 
 ## ☕ [Buy me a coffee](https://buymeacoffee.com/dizgioyunu)
@@ -46,7 +46,7 @@ If DeskLoaf made your desktop a little cozier, you can buy me a coffee to help c
 Questions, feedback, or bug reports? Email [dizgi.oyunu@gmail.com](mailto:dizgi.oyunu@gmail.com).
 
 ## Privacy and terms
-Do not submit personal reference photos or videos to this repository. If using an external tool to generate artwork, check what it uploads and retains. DeskLoaf is provided as-is; back up custom character inputs before rebuilding.
+Do not submit personal reference photos or videos to this repository. Keep reference files outside the repo checkout. If you share a reference with a cloud AI or image-generation tool, that service processes it. Check what the service uploads and retains before sharing. DeskLoaf is provided as-is; back up custom character inputs before rebuilding.
 
 **AI results and local access.** The DeskLoaf app runs locally without AI. If you use an AI tool to create a character, results depend on the tool, your inputs, and how you review the output. A close likeness or a usable animation isn't guaranteed. Review an agent's commands and permissions before letting it make changes on your Mac.
 
