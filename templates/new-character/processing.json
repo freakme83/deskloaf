@@ -1,0 +1,64 @@
+{
+  "canvas_size": [
+    576,
+    512
+  ],
+  "anchor": [
+    288,
+    410
+  ],
+  "reference_height": 200,
+  "reference_landmarks": [
+    [
+      200,
+      100
+    ],
+    [
+      300,
+      100
+    ]
+  ],
+  "island_cleanup_max_pixels": 0,
+  "background": "#e8e4df",
+  "preview_heights": [
+    64,
+    96,
+    128
+  ],
+  "animations": {
+    "seated-idle": {
+      "asset": "P02",
+      "landmarks": [
+        [
+          200,
+          100
+        ],
+        [
+          300,
+          100
+        ]
+      ],
+      "source_anchor": [
+        256,
+        410
+      ],
+      "target_anchor": [
+        288,
+        410
+      ],
+      "timing_source": "User-approved frame cadence",
+      "durations_ms": [
+        1200,
+        100,
+        120,
+        1200
+      ],
+      "source": "raw"
+    }
+  },
+  "sequence": [
+    {
+      "clip": "seated-idle"
+    }
+  ]
+}

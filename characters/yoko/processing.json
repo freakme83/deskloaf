@@ -1,0 +1,327 @@
+{
+  "canvas_size": [
+    576,
+    512
+  ],
+  "anchor": [
+    288,
+    410
+  ],
+  "reference_height": 351,
+  "reference_landmarks": [
+    [
+      188,
+      66
+    ],
+    [
+      278.5,
+      66
+    ]
+  ],
+  "island_cleanup_max_pixels": 2,
+  "background": "#e8e4df",
+  "preview_heights": [
+    64,
+    96,
+    128
+  ],
+  "animations": {
+    "walk-right": {
+      "asset": "P02",
+      "landmarks": [
+        [
+          341,
+          103
+        ],
+        [
+          430,
+          103
+        ]
+      ],
+      "source_anchor": [
+        324,
+        410
+      ],
+      "timing_source": "Provisional 100 ms target from decisions and M1 brief. Standalone archive preview uses 140 ms.",
+      "target_anchor": [
+        366,
+        410
+      ],
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    "seated-idle": {
+      "asset": "P03",
+      "landmarks": [
+        [
+          188,
+          66
+        ],
+        [
+          278.5,
+          66
+        ]
+      ],
+      "source_anchor": [
+        242,
+        410
+      ],
+      "timing_source": "Provisional blink cadence. Hold neutral between occasional blinks.",
+      "durations_ms": [
+        2000,
+        100,
+        120,
+        180
+      ],
+      "region_copies": [
+        {
+          "source_frame": 1,
+          "target_frame": 2,
+          "box": [0, 206, 576, 512]
+        }
+      ],
+      "idle": {
+        "neutral_frame": 1,
+        "blink_frames": [
+          2,
+          3,
+          4,
+          1
+        ],
+        "blink_interval_ms": [
+          6000,
+          14000
+        ],
+        "timing_status": "provisional"
+      }
+    },
+    "stand-right": {
+      "asset": "P04",
+      "landmarks": [
+        [
+          342,
+          100
+        ],
+        [
+          434,
+          100
+        ]
+      ],
+      "source_anchor": [
+        242,
+        410
+      ],
+      "timing_source": "Recovered 110 ms source cadence from standalone transition preview.",
+      "scale": 1,
+      "durations_ms": [
+        110,
+        110,
+        110,
+        110,
+        110,
+        110
+      ]
+    },
+    "sleeping-idle": {
+      "asset": "P05",
+      "landmarks": [
+        [
+          270,
+          257
+        ],
+        [
+          404,
+          258
+        ]
+      ],
+      "source_anchor": [
+        242,
+        410
+      ],
+      "timing_source": "Recovered per-frame cadence from the archived sleep GIF.",
+      "scale": 1,
+      "durations_ms": [
+        900,
+        850,
+        900,
+        850
+      ]
+    },
+    "lie-down": {
+      "asset": "P06",
+      "landmarks": [
+        [
+          195,
+          68
+        ],
+        [
+          287,
+          68
+        ]
+      ],
+      "source_anchor": [
+        242,
+        410
+      ],
+      "timing_source": "Provisional symmetric settle and wake cadence. No standalone archive preview.",
+      "scale": 1,
+      "durations_ms": [
+        120,
+        150,
+        170,
+        190,
+        200,
+        190
+      ]
+    },
+    "stretch": {
+      "asset": "P07",
+      "landmarks": [
+        [
+          265,
+          104
+        ],
+        [
+          359,
+          104
+        ]
+      ],
+      "source_anchor": [
+        242,
+        410
+      ],
+      "timing_source": "Approved manifest timings.",
+      "scale": 1
+    },
+    "yawn": {
+      "asset": "P08",
+      "landmarks": [
+        [
+          188,
+          66
+        ],
+        [
+          278.5,
+          66
+        ]
+      ],
+      "source_anchor": [
+        242,
+        410
+      ],
+      "timing_source": "Approved manifest timings.",
+      "scale": 1
+    }
+  },
+  "variants": {
+    "sit-right": {
+      "clip": "stand-right",
+      "reverse": true
+    },
+    "stand-left": {
+      "clip": "stand-right",
+      "mirror": true,
+      "pins": {
+        "1": [
+          "seated-idle",
+          1
+        ]
+      }
+    },
+    "sit-left": {
+      "clip": "stand-right",
+      "mirror": true,
+      "reverse": true,
+      "pins": {
+        "1": [
+          "seated-idle",
+          1
+        ]
+      }
+    },
+    "walk-left": {
+      "clip": "walk-right",
+      "mirror": true
+    },
+    "wake-up": {
+      "clip": "lie-down",
+      "reverse": true
+    }
+  },
+  "sequence": [
+    {
+      "clip": "seated-idle"
+    },
+    {
+      "clip": "stand-right"
+    },
+    {
+      "clip": "walk-right",
+      "repeat": 4,
+      "speed_px_per_second": 180
+    },
+    {
+      "clip": "walk-right",
+      "frame": 1
+    },
+    {
+      "clip": "sit-right"
+    },
+    {
+      "clip": "seated-idle"
+    },
+    {
+      "clip": "yawn"
+    },
+    {
+      "clip": "seated-idle"
+    },
+    {
+      "clip": "stretch"
+    },
+    {
+      "clip": "seated-idle"
+    },
+    {
+      "clip": "lie-down"
+    },
+    {
+      "clip": "sleeping-idle",
+      "hold_ms": 700
+    },
+    {
+      "clip": "wake-up"
+    },
+    {
+      "clip": "seated-idle"
+    },
+    {
+      "clip": "stand-left"
+    },
+    {
+      "clip": "walk-left",
+      "repeat": 4,
+      "speed_px_per_second": -180
+    },
+    {
+      "clip": "walk-left",
+      "frame": 1
+    },
+    {
+      "clip": "sit-left"
+    },
+    {
+      "clip": "seated-idle"
+    }
+  ],
+  "baseline_anchor": [
+    242,
+    410
+  ]
+}

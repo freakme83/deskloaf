@@ -1,0 +1,129 @@
+{
+  "asset": "P11",
+  "source_sha256": "51282644d3e3ba1db984dd8d4c97900b0b7b46039eea3c336e3ad2b929d27c6f",
+  "prepared_sha256": "a7beddf4bd8abc6ff795fe1f3a308be1716eacabac78a85609899863f1f2f2da",
+  "reference_sources": {
+    "frame_1": "sprites/normalized/yoko-loaf-idle.png#(0,0,512,512)",
+    "frame_6": "m1/sheets/sleeping-idle.png#(32,0,544,512)"
+  },
+  "intermediate_vertical_shifts_px": [
+    -6,
+    -6,
+    -5,
+    -6
+  ],
+  "threshold_ground_edge_y": 410,
+  "frames": [
+    {
+      "frame": 1,
+      "alpha_bbox": [
+        91,
+        177,
+        420,
+        410
+      ],
+      "alpha_threshold_128_bbox": [
+        91,
+        177,
+        420,
+        410
+      ],
+      "thresholded_silhouette_touches_cell_edge": false,
+      "duration_ms": 450
+    },
+    {
+      "frame": 2,
+      "alpha_bbox": [
+        0,
+        3,
+        512,
+        506
+      ],
+      "alpha_threshold_128_bbox": [
+        33,
+        110,
+        461,
+        410
+      ],
+      "thresholded_silhouette_touches_cell_edge": false,
+      "duration_ms": 160
+    },
+    {
+      "frame": 3,
+      "alpha_bbox": [
+        0,
+        0,
+        511,
+        506
+      ],
+      "alpha_threshold_128_bbox": [
+        30,
+        139,
+        466,
+        410
+      ],
+      "thresholded_silhouette_touches_cell_edge": false,
+      "duration_ms": 160
+    },
+    {
+      "frame": 4,
+      "alpha_bbox": [
+        0,
+        0,
+        512,
+        507
+      ],
+      "alpha_threshold_128_bbox": [
+        39,
+        141,
+        468,
+        410
+      ],
+      "thresholded_silhouette_touches_cell_edge": false,
+      "duration_ms": 140
+    },
+    {
+      "frame": 5,
+      "alpha_bbox": [
+        0,
+        0,
+        512,
+        506
+      ],
+      "alpha_threshold_128_bbox": [
+        33,
+        135,
+        462,
+        410
+      ],
+      "thresholded_silhouette_touches_cell_edge": false,
+      "duration_ms": 140
+    },
+    {
+      "frame": 6,
+      "alpha_bbox": [
+        105,
+        180,
+        434,
+        410
+      ],
+      "alpha_threshold_128_bbox": [
+        105,
+        180,
+        434,
+        410
+      ],
+      "thresholded_silhouette_touches_cell_edge": false,
+      "duration_ms": 450
+    }
+  ],
+  "clipping": "none at alpha >=128: thresholded silhouettes are strictly inside every 512x512 cell; faint source antialias alpha is preserved",
+  "reverse_durations_ms": [
+    450,
+    140,
+    140,
+    160,
+    160,
+    450
+  ]
+}

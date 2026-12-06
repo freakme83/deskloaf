@@ -1,0 +1,291 @@
+{
+  "walk-right": {
+    "scale": 1.01685,
+    "landmark_span": 89.0,
+    "timing_source": "Provisional 100 ms target from decisions and M1 brief. Standalone archive preview uses 140 ms.",
+    "frames": [
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      }
+    ]
+  },
+  "seated-idle": {
+    "scale": 1.0,
+    "landmark_span": 90.5,
+    "timing_source": "Provisional blink cadence. Hold neutral between occasional blinks.",
+    "frames": [
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      }
+    ]
+  },
+  "stand-right": {
+    "scale": 1,
+    "landmark_span": 92.0,
+    "timing_source": "Recovered 110 ms source cadence from standalone transition preview.",
+    "frames": [
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      }
+    ]
+  },
+  "sleeping-idle": {
+    "scale": 1,
+    "landmark_span": 134.0,
+    "timing_source": "Recovered per-frame cadence from the archived sleep GIF.",
+    "frames": [
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      }
+    ]
+  },
+  "lie-down": {
+    "scale": 1,
+    "landmark_span": 92.0,
+    "timing_source": "Provisional symmetric settle and wake cadence. No standalone archive preview.",
+    "frames": [
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      }
+    ]
+  },
+  "stretch": {
+    "scale": 1,
+    "landmark_span": 94.0,
+    "timing_source": "Approved manifest timings.",
+    "frames": [
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      }
+    ]
+  },
+  "yawn": {
+    "scale": 1,
+    "landmark_span": 90.5,
+    "timing_source": "Approved manifest timings.",
+    "frames": [
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      },
+      {
+        "edge": false,
+        "islands": [],
+        "removed_pixels": 0,
+        "partial_alpha": 0
+      }
+    ]
+  }
+}

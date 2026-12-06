@@ -1,0 +1,728 @@
+{
+  "canvas_size": [
+    576,
+    512
+  ],
+  "anchor": [
+    288,
+    410
+  ],
+  "animations": {
+    "walk-right": {
+      "path": "sheets/walk-right.png",
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            576,
+            512
+          ],
+          "duration_ms": 100
+        },
+        {
+          "rect": [
+            576,
+            0,
+            1152,
+            512
+          ],
+          "duration_ms": 100
+        },
+        {
+          "rect": [
+            1152,
+            0,
+            1728,
+            512
+          ],
+          "duration_ms": 100
+        },
+        {
+          "rect": [
+            1728,
+            0,
+            2304,
+            512
+          ],
+          "duration_ms": 100
+        },
+        {
+          "rect": [
+            0,
+            512,
+            576,
+            1024
+          ],
+          "duration_ms": 100
+        },
+        {
+          "rect": [
+            576,
+            512,
+            1152,
+            1024
+          ],
+          "duration_ms": 100
+        }
+      ],
+      "playback": "loop"
+    },
+    "seated-idle": {
+      "path": "sheets/seated-idle.png",
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            576,
+            512
+          ],
+          "duration_ms": 2000
+        },
+        {
+          "rect": [
+            576,
+            0,
+            1152,
+            512
+          ],
+          "duration_ms": 100
+        },
+        {
+          "rect": [
+            1152,
+            0,
+            1728,
+            512
+          ],
+          "duration_ms": 120
+        },
+        {
+          "rect": [
+            1728,
+            0,
+            2304,
+            512
+          ],
+          "duration_ms": 180
+        }
+      ],
+      "playback": "loop",
+      "idle": {
+        "neutral_frame": 1,
+        "blink_frames": [
+          2,
+          3,
+          4,
+          1
+        ],
+        "blink_interval_ms": [
+          6000,
+          14000
+        ],
+        "timing_status": "provisional"
+      }
+    },
+    "stand-right": {
+      "path": "sheets/stand-right.png",
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            576,
+            512
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            576,
+            0,
+            1152,
+            512
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            1152,
+            0,
+            1728,
+            512
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            1728,
+            0,
+            2304,
+            512
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            0,
+            512,
+            576,
+            1024
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            576,
+            512,
+            1152,
+            1024
+          ],
+          "duration_ms": 110
+        }
+      ],
+      "playback": "once"
+    },
+    "sleeping-idle": {
+      "path": "sheets/sleeping-idle.png",
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            576,
+            512
+          ],
+          "duration_ms": 900
+        },
+        {
+          "rect": [
+            576,
+            0,
+            1152,
+            512
+          ],
+          "duration_ms": 850
+        },
+        {
+          "rect": [
+            1152,
+            0,
+            1728,
+            512
+          ],
+          "duration_ms": 900
+        },
+        {
+          "rect": [
+            1728,
+            0,
+            2304,
+            512
+          ],
+          "duration_ms": 850
+        }
+      ],
+      "playback": "loop"
+    },
+    "lie-down": {
+      "path": "sheets/lie-down.png",
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            576,
+            512
+          ],
+          "duration_ms": 120
+        },
+        {
+          "rect": [
+            576,
+            0,
+            1152,
+            512
+          ],
+          "duration_ms": 150
+        },
+        {
+          "rect": [
+            1152,
+            0,
+            1728,
+            512
+          ],
+          "duration_ms": 170
+        },
+        {
+          "rect": [
+            1728,
+            0,
+            2304,
+            512
+          ],
+          "duration_ms": 190
+        },
+        {
+          "rect": [
+            0,
+            512,
+            576,
+            1024
+          ],
+          "duration_ms": 200
+        },
+        {
+          "rect": [
+            576,
+            512,
+            1152,
+            1024
+          ],
+          "duration_ms": 190
+        }
+      ],
+      "playback": "once"
+    },
+    "stretch": {
+      "path": "sheets/stretch.png",
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            576,
+            512
+          ],
+          "duration_ms": 100
+        },
+        {
+          "rect": [
+            576,
+            0,
+            1152,
+            512
+          ],
+          "duration_ms": 180
+        },
+        {
+          "rect": [
+            1152,
+            0,
+            1728,
+            512
+          ],
+          "duration_ms": 220
+        },
+        {
+          "rect": [
+            1728,
+            0,
+            2304,
+            512
+          ],
+          "duration_ms": 250
+        },
+        {
+          "rect": [
+            0,
+            512,
+            576,
+            1024
+          ],
+          "duration_ms": 800
+        },
+        {
+          "rect": [
+            576,
+            512,
+            1152,
+            1024
+          ],
+          "duration_ms": 650
+        },
+        {
+          "rect": [
+            1152,
+            512,
+            1728,
+            1024
+          ],
+          "duration_ms": 300
+        },
+        {
+          "rect": [
+            1728,
+            512,
+            2304,
+            1024
+          ],
+          "duration_ms": 150
+        }
+      ],
+      "playback": "once"
+    },
+    "yawn": {
+      "path": "sheets/yawn.png",
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            576,
+            512
+          ],
+          "duration_ms": 400
+        },
+        {
+          "rect": [
+            576,
+            0,
+            1152,
+            512
+          ],
+          "duration_ms": 220
+        },
+        {
+          "rect": [
+            1152,
+            0,
+            1728,
+            512
+          ],
+          "duration_ms": 240
+        },
+        {
+          "rect": [
+            1728,
+            0,
+            2304,
+            512
+          ],
+          "duration_ms": 650
+        },
+        {
+          "rect": [
+            0,
+            512,
+            576,
+            1024
+          ],
+          "duration_ms": 280
+        },
+        {
+          "rect": [
+            576,
+            512,
+            1152,
+            1024
+          ],
+          "duration_ms": 500
+        }
+      ],
+      "playback": "once"
+    },
+    "sit-right": {
+      "path": "sheets/sit-right.png",
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            576,
+            512
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            576,
+            0,
+            1152,
+            512
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            1152,
+            0,
+            1728,
+            512
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            1728,
+            0,
+            2304,
+            512
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            0,
+            512,
+            576,
+            1024
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            576,
+            512,
+            1152,
+            1024
+          ],
+          "duration_ms": 110
+        }
+      ],
+      "playback": "once"
+    },
+    "stand-left": {
+      "path": "sheets/stand-left.png",
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            576,
+            512
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            576,
+            0,
+            1152,
+            512
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            1152,
+            0,
+            1728,
+            512
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            1728,
+            0,
+            2304,
+            512
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            0,
+            512,
+            576,
+            1024
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            576,
+            512,
+            1152,
+            1024
+          ],
+          "duration_ms": 110
+        }
+      ],
+      "playback": "once"
+    },
+    "sit-left": {
+      "path": "sheets/sit-left.png",
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            576,
+            512
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            576,
+            0,
+            1152,
+            512
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            1152,
+            0,
+            1728,
+            512
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            1728,
+            0,
+            2304,
+            512
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            0,
+            512,
+            576,
+            1024
+          ],
+          "duration_ms": 110
+        },
+        {
+          "rect": [
+            576,
+            512,
+            1152,
+            1024
+          ],
+          "duration_ms": 110
+        }
+      ],
+      "playback": "once"
+    },
+    "walk-left": {
+      "path": "sheets/walk-left.png",
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            576,
+            512
+          ],
+          "duration_ms": 100
+        },
+        {
+          "rect": [
+            576,
+            0,
+            1152,
+            512
+          ],
+          "duration_ms": 100
+        },
+        {
+          "rect": [
+            1152,
+            0,
+            1728,
+            512
+          ],
+          "duration_ms": 100
+        },
+        {
+          "rect": [
+            1728,
+            0,
+            2304,
+            512
+          ],
+          "duration_ms": 100
+        },
+        {
+          "rect": [
+            0,
+            512,
+            576,
+            1024
+          ],
+          "duration_ms": 100
+        },
+        {
+          "rect": [
+            576,
+            512,
+            1152,
+            1024
+          ],
+          "duration_ms": 100
+        }
+      ],
+      "playback": "loop"
+    },
+    "wake-up": {
+      "path": "sheets/wake-up.png",
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            576,
+            512
+          ],
+          "duration_ms": 190
+        },
+        {
+          "rect": [
+            576,
+            0,
+            1152,
+            512
+          ],
+          "duration_ms": 200
+        },
+        {
+          "rect": [
+            1152,
+            0,
+            1728,
+            512
+          ],
+          "duration_ms": 190
+        },
+        {
+          "rect": [
+            1728,
+            0,
+            2304,
+            512
+          ],
+          "duration_ms": 170
+        },
+        {
+          "rect": [
+            0,
+            512,
+            576,
+            1024
+          ],
+          "duration_ms": 150
+        },
+        {
+          "rect": [
+            576,
+            512,
+            1152,
+            1024
+          ],
+          "duration_ms": 120
+        }
+      ],
+      "playback": "once"
+    }
+  }
+}

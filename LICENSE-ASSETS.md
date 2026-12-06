@@ -1,0 +1,4 @@
+# Yoko demo assets
+Yoko's character artwork, sprite sheets, frames, animated previews, and copies of those visual assets inside the demo bundle are separate from the MIT-licensed software. This notice covers those visual assets, not your own character or the DeskLoaf source code.
+
+To the extent the project has rights to grant, you may download, copy locally, build, install, and run the included Yoko demo at no charge to try DeskLoaf. You may not sell, charge for access to, or include the Yoko visual assets or the bundled Yoko demo in a paid product or service. This permission does not license separate commercial use or redistribution of Yoko assets. Link to the official repository rather than repackaging the demo unless you have separate permission. All other rights, where applicable, are reserved.

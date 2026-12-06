@@ -1,0 +1,24 @@
+# DeskLoaf
+DeskLoaf is a native macOS desktop pet and a toolkit for making your own. Try Yoko, the included demo cat, or use the production skill to build a separate character.
+
+![Yoko walking](characters/yoko/previews/yoko_walk.gif)
+
+## Try Yoko
+Requires macOS 13 or newer, Xcode Command Line Tools, and Python 3.10 or newer. On a Mac with those prerequisites, open Terminal in this folder:
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r tools/requirements.txt
+DESKLOAF_PYTHON="$PWD/.venv/bin/python" bash app/build.sh
+open app/.build/DeskLoaf.app
+```
+
+Use **Demo Mode** in the menu bar to preview the included animations. This is a source build for the current Mac architecture, signed locally, not a notarized downloadable app. See [app controls and build details](app/README.md).
+
+## Make your own pet
+Start with [the production skill](SKILL.md). Use your own photos privately, or start from a written description. The minimum is seated idle and walking left/right. Stand-up and sit-down transitions are optional. Animation generation is a separate preparation step; the macOS app does not include an image generator or need an LLM to run. See the [repository map](REPO_MAP.md) for maintenance and production routes.
+
+## Privacy and terms
+Do not submit personal reference photos or videos to this repository. If using an external tool to generate artwork, check what it uploads and retains. DeskLoaf is provided as-is; back up custom character inputs before rebuilding.
+
+[MIT applies to the source code](LICENSE). [Yoko's visual assets are a separate free demo](LICENSE-ASSETS.md), not MIT-licensed artwork.

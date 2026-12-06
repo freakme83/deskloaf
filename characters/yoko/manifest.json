@@ -1,0 +1,476 @@
+{
+  "character": "yoko",
+  "normalization_status": "pending",
+  "assets": [
+    {
+      "id": "P01",
+      "name": "master-character-sheet",
+      "status": "approved",
+      "raw": {
+        "path": "sprites/raw/P01-master-character-sheet.png",
+        "sha256": "059216b4c99770b4ec5e94c2f92799f67cadf3be5ee4e97532d923538f6ecdb6",
+        "size_px": [
+          1312,
+          1199
+        ]
+      },
+      "prompt": "../../prompts/P01.md"
+    },
+    {
+      "id": "P02",
+      "name": "walk-right",
+      "status": "approved",
+      "raw": {
+        "path": "sprites/raw/P02-walk-right.png",
+        "sha256": "4fe8727c065e40792b104270d33fea4f38358cbb2f71230ab999f67d837a776a",
+        "size_px": [
+          1536,
+          1024
+        ]
+      },
+      "prompt": "../../prompts/P02.md",
+      "normalized": {
+        "path": "sprites/normalized/yoko-walk-right.png",
+        "sha256": "c97ae3899eca9b1e41ffe8d35da901287808be5d6a356c6bbc88751045b42e73",
+        "size_px": [
+          1536,
+          1024
+        ]
+      },
+      "columns": 3,
+      "rows": 2,
+      "frame_count": 6,
+      "cell_size_px": [
+        512,
+        512
+      ],
+      "frame_order": "row-major",
+      "playback": "loop"
+    },
+    {
+      "id": "P03",
+      "name": "seated-idle",
+      "status": "approved",
+      "raw": {
+        "path": "sprites/raw/P03-seated-idle.png",
+        "sha256": "59aa7fbf9d1866f29a8f1c65fa34e9bec02f76a870844ddca83761b3ab9ed4a7",
+        "size_px": [
+          999,
+          1574
+        ]
+      },
+      "prompt": "../../prompts/P03.md",
+      "normalized": {
+        "path": "sprites/normalized/yoko-seated-idle.png",
+        "sha256": "30319ab8c0b52a721de189ddd946e8a4388157dcd0d7dd96151ab90fa28d84ba",
+        "size_px": [
+          1024,
+          1024
+        ]
+      },
+      "columns": 2,
+      "rows": 2,
+      "frame_count": 4,
+      "cell_size_px": [
+        512,
+        512
+      ],
+      "frame_order": "row-major",
+      "playback": "loop"
+    },
+    {
+      "id": "P04",
+      "name": "sit-to-walk-right",
+      "status": "approved",
+      "raw": {
+        "path": "sprites/raw/P04-sit-to-walk-right.png",
+        "sha256": "f35f880149836f8828d66a7c5d561f91a09df2416aa77e8963813e2fdc208a27",
+        "size_px": [
+          1536,
+          1024
+        ]
+      },
+      "prompt": "../../prompts/P04.md",
+      "normalized": {
+        "path": "sprites/normalized/yoko-sit-to-walk-right.png",
+        "sha256": "d12e642632aa2e88164ff98b27a45b390e7fa8cedbad501307a93714b5f01486",
+        "size_px": [
+          1536,
+          1024
+        ]
+      },
+      "columns": 3,
+      "rows": 2,
+      "frame_count": 6,
+      "cell_size_px": [
+        512,
+        512
+      ],
+      "frame_order": "row-major",
+      "playback": "once"
+    },
+    {
+      "id": "P05",
+      "name": "sleeping-idle",
+      "status": "approved",
+      "raw": {
+        "path": "sprites/raw/P05-sleeping-idle.png",
+        "sha256": "585032390da2a1afbc8ff2debab007136799fb203637320757d214e8af2985bd",
+        "size_px": [
+          1774,
+          887
+        ]
+      },
+      "prompt": "../../prompts/P05.md",
+      "normalized": {
+        "path": "sprites/normalized/yoko-sleeping-idle.png",
+        "sha256": "01173a634b6a860cbe941fb3419e5af844bc41c7a659d36f7be745c950a4d6ba",
+        "size_px": [
+          1024,
+          1024
+        ]
+      },
+      "columns": 2,
+      "rows": 2,
+      "frame_count": 4,
+      "cell_size_px": [
+        512,
+        512
+      ],
+      "frame_order": "row-major",
+      "playback": "loop"
+    },
+    {
+      "id": "P06",
+      "name": "sit-to-sleep",
+      "status": "accepted_for_prototype",
+      "raw": {
+        "path": "sprites/raw/P06-sit-to-sleep.png",
+        "sha256": "84d209c2f88b28578e66b930be3881f751cd53fc0543c5318ec147a773ac8720",
+        "size_px": [
+          1536,
+          1024
+        ]
+      },
+      "prompt": "../../prompts/P06.md",
+      "normalized": {
+        "path": "sprites/normalized/yoko-sit-to-sleep.png",
+        "sha256": "74fcc80d0a2d15e4c3895385826004720d0483286daffa9d869d50f80b0710c4",
+        "size_px": [
+          1536,
+          1024
+        ]
+      },
+      "columns": 3,
+      "rows": 2,
+      "frame_count": 6,
+      "cell_size_px": [
+        512,
+        512
+      ],
+      "frame_order": "row-major",
+      "playback": "once"
+    },
+    {
+      "id": "P07",
+      "name": "stretch",
+      "version": "v1",
+      "status": "accepted_for_prototype",
+      "raw": {
+        "path": "sprites/raw/P07-stretch.png",
+        "sha256": "aaa00da6e98fd74a5d4fca831b44e3b8ca70da5406d3226d5f1d77b5e1677362",
+        "size_px": [
+          1774,
+          887
+        ]
+      },
+      "normalized": {
+        "path": "sprites/normalized/yoko-stretch.png",
+        "sha256": "ba8870c0df18d8c4e0d723b4a546cc49a076e8258eea27d0b15959bda0cf8aab",
+        "size_px": [
+          2048,
+          1024
+        ]
+      },
+      "prompt": "../../prompts/P07.md",
+      "preview": "previews/yoko-stretch.gif",
+      "columns": 4,
+      "rows": 2,
+      "frame_count": 8,
+      "cell_size_px": [
+        512,
+        512
+      ],
+      "frame_order": "row-major",
+      "playback": "once",
+      "frame_durations_ms": [
+        100,
+        180,
+        220,
+        250,
+        800,
+        650,
+        300,
+        150
+      ]
+    },
+    {
+      "id": "P08",
+      "name": "yawn",
+      "status": "approved",
+      "behavior": "seated expressive one-shot",
+      "raw": {
+        "path": "sprites/raw/P08-yawn.png",
+        "sha256": "15ee03ffe0dcb82252a531559e1fa14dd3525340ed1b29e55c46995a731e7b53",
+        "size_px": [
+          1536,
+          1024
+        ]
+      },
+      "normalized": {
+        "path": "sprites/normalized/yoko-yawn.png",
+        "sha256": "ff34e38eb542c0d923ff3cdcacaa497bbb20633216cd649a4cc319ae12ff3614",
+        "size_px": [
+          1536,
+          1024
+        ]
+      },
+      "prompt": "../../prompts/P08.md",
+      "preview": "previews/yoko-yawn.gif",
+      "columns": 3,
+      "rows": 2,
+      "frame_count": 6,
+      "cell_size_px": [
+        512,
+        512
+      ],
+      "frame_order": "row-major",
+      "playback": "once",
+      "frame_durations_ms": [
+        400,
+        220,
+        240,
+        650,
+        280,
+        500
+      ],
+      "base_state": "seated_idle",
+      "end_state": "seated_idle"
+    },
+    {
+      "id": "P09",
+      "name": "loaf-idle",
+      "version": "v2",
+      "status": "approved",
+      "raw": {
+        "path": "sprites/raw/P09-loaf-idle.png",
+        "sha256": "fb9a4ca4aee6843f6b6f45d892e97fefafec38fa91822996937fc590deb7e1c7",
+        "size_px": [
+          1356,
+          1159
+        ]
+      },
+      "normalized": {
+        "path": "sprites/normalized/yoko-loaf-idle.png",
+        "sha256": "1298d57d49f3432e4a30c650af25d7af8dc78fc47a10ae2a7d91787145e94eed",
+        "size_px": [
+          1024,
+          1024
+        ]
+      },
+      "prompt": "../../prompts/P09.md",
+      "preview": "previews/yoko-loaf-idle.gif",
+      "columns": 2,
+      "rows": 2,
+      "frame_count": 4,
+      "cell_size_px": [
+        512,
+        512
+      ],
+      "frame_order": "row-major",
+      "playback": "loop",
+      "frame_durations_ms": [
+        750,
+        750,
+        750,
+        750
+      ],
+      "canonical_endpoint": {
+        "frame": 1,
+        "pose": "neutral_loaf"
+      }
+    },
+    {
+      "id": "P10",
+      "name": "seated-to-loaf",
+      "version": "timing-v2",
+      "status": "approved",
+      "raw": {
+        "path": "sprites/raw/P10-seated-to-loaf.png",
+        "sha256": "da0d98274cbc789939ada052a12a4555547c3e0e0e9123b4c07519bc8716594d",
+        "size_px": [
+          1536,
+          1024
+        ]
+      },
+      "normalized": {
+        "path": "sprites/normalized/yoko-seated-to-loaf.png",
+        "sha256": "4abdd547a4812e69b6488584f25050bd1c8cca3a7dc23f3ec3c6d68dcb529114",
+        "size_px": [
+          1536,
+          1024
+        ]
+      },
+      "prompt": "../../prompts/P10.md",
+      "preview": "previews/yoko-seated-to-loaf.gif",
+      "reverse_preview": "previews/yoko-loaf-to-seated.gif",
+      "columns": 3,
+      "rows": 2,
+      "frame_count": 6,
+      "cell_size_px": [
+        512,
+        512
+      ],
+      "frame_order": "row-major",
+      "playback": "once",
+      "frame_durations_ms": [
+        450,
+        140,
+        250,
+        90,
+        80,
+        450
+      ],
+      "reverse_frame_durations_ms": [
+        450,
+        80,
+        90,
+        250,
+        140,
+        450
+      ],
+      "canonical_endpoints": {
+        "first": {
+          "asset": "P03",
+          "frame": 1
+        },
+        "last": {
+          "asset": "P09",
+          "version": "v2",
+          "frame": 1
+        }
+      }
+    },
+    {
+      "id": "P11",
+      "name": "loaf-to-sleep",
+      "version": "phase-a-prepared-v1",
+      "status": "approved",
+      "raw": {
+        "path": "sprites/raw/P11-loaf-to-sleep.png",
+        "sha256": "51282644d3e3ba1db984dd8d4c97900b0b7b46039eea3c336e3ad2b929d27c6f",
+        "size_px": [1536, 1024]
+      },
+      "normalized": {
+        "path": "sprites/normalized/yoko-loaf-to-sleep.png",
+        "sha256": "a7beddf4bd8abc6ff795fe1f3a308be1716eacabac78a85609899863f1f2f2da",
+        "size_px": [1536, 1024]
+      },
+      "prompt": "../../prompts/P11.md",
+      "preview": "previews/yoko-loaf-to-sleep.gif",
+      "reverse_preview": "previews/yoko-sleep-to-loaf.gif",
+      "columns": 3,
+      "rows": 2,
+      "frame_count": 6,
+      "cell_size_px": [512, 512],
+      "frame_order": "row-major",
+      "playback": "once",
+      "frame_durations_ms": [450, 160, 160, 140, 140, 450],
+      "reverse_frame_durations_ms": [450, 140, 140, 160, 160, 450],
+      "canonical_endpoints": {
+        "first": {"asset": "P09", "version": "v2", "frame": 1},
+        "last": {"asset": "P05", "runtime_sheet": "m1/sheets/sleeping-idle.png", "crop": [32, 0, 544, 512]}
+      },
+      "approval": {
+        "authorized_by": "Onur",
+        "scope": "Forward and reverse motion approved on 4 December 2026; archive and merge approved separately from runtime integration",
+        "source_sha256": "51282644d3e3ba1db984dd8d4c97900b0b7b46039eea3c336e3ad2b929d27c6f",
+        "source_note": "User-approved reuploaded PNG copy; original generator bytes were not supplied."
+      }
+    }
+  ],
+  "previews": [
+    {
+      "path": "previews/yoko_walk.gif",
+      "sha256": "96b08c1feb1a772ae086f1e891dc006bfd7740fed2db2bdeb4dd8e5d9c090b05",
+      "size_px": [
+        256,
+        200
+      ]
+    },
+    {
+      "path": "previews/yoko_transition.gif",
+      "sha256": "a6d942510c5e5b9b442afeadf068b3cda1cc2414155dbdddf07f6c347668c4fa",
+      "size_px": [
+        360,
+        250
+      ]
+    },
+    {
+      "path": "previews/yoko_full_cycle.gif",
+      "sha256": "11e098133d794983f458048fa348c19932c0976f04cfb289ac733b16136bba6a",
+      "size_px": [
+        360,
+        250
+      ]
+    },
+    {
+      "path": "previews/yoko_sleep.gif",
+      "sha256": "f8d65054cdaead13f2504630020be602e81756ee993d72395508cba38ec55399",
+      "size_px": [
+        280,
+        200
+      ]
+    },
+    {
+      "path": "previews/yoko-stretch.gif",
+      "sha256": "c55f57aba26442b38556b593f2de9a1479e6d46a99b815eb607c43ac7bedc855",
+      "size_px": [
+        256,
+        256
+      ]
+    },
+    {
+      "path": "previews/yoko-yawn.gif",
+      "sha256": "8a3294adef1b4b2055b92b0417dfca5b52c81130e135d301ef2f36803abccc6c",
+      "size_px": [
+        256,
+        256
+      ]
+    },
+    {
+      "path": "previews/yoko-loaf-idle.gif",
+      "sha256": "08da16203a40c4d5c312adc615b5ed558ddc0411d425f8e8c454a593ad44726c",
+      "size_px": [
+        256,
+        256
+      ]
+    },
+    {
+      "path": "previews/yoko-seated-to-loaf.gif",
+      "sha256": "dc7d15787fa6f957e0dc89d35a5b8ae7a15dcfb36c998a39b702f9ed6dfddbaf",
+      "size_px": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "previews/yoko-loaf-to-seated.gif",
+      "sha256": "189bb661179f15c5e27435f463c0202202cffb293e14dcb8d7904b47b32a2988",
+      "size_px": [
+        512,
+        512
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "character": "replace-with-stable-id",
+  "normalization_status": "pending",
+  "assets": [
+    {
+      "id": "P01",
+      "name": "master-character-sheet",
+      "status": "pending",
+      "raw": {"path": "sprites/raw/P01-master.png", "sha256": "record-after-saving", "size_px": [0, 0]},
+      "prompt": "prompts/P01.md"
+    },
+    {
+      "id": "P02",
+      "name": "seated-idle",
+      "status": "pending",
+      "raw": {"path": "sprites/raw/P02-seated-idle.png", "sha256": "record-after-saving", "size_px": [0, 0]},
+      "prompt": "prompts/P02.md",
+      "columns": 2,
+      "rows": 2,
+      "frame_count": 4,
+      "cell_size_px": [512, 512],
+      "frame_order": "row-major",
+      "playback": "loop",
+      "frame_durations_ms": [1200, 100, 120, 1200]
+    }
+  ]
+}
