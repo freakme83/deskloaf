@@ -35,6 +35,10 @@ Read SKILL.md and follow Route A. Start by asking for reference photos or a writ
 
 If DeskLoaf made your desktop a little cozier, you can buy me a coffee to help cover the costs of building and maintaining it. DeskLoaf is free to use, and support is always optional.
 
+## Feedback and contact
+
+Questions, feedback, or bug reports? Email [dizgi.oyunu@gmail.com](mailto:dizgi.oyunu@gmail.com).
+
 ## Privacy and terms
 Do not submit personal reference photos or videos to this repository. If using an external tool to generate artwork, check what it uploads and retains. DeskLoaf is provided as-is; back up custom character inputs before rebuilding.
 
