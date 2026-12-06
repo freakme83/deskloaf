@@ -31,6 +31,10 @@ https://github.com/freakme83/deskloaf
 Read SKILL.md and follow Route A. Start by asking for reference photos or a written description. Keep any photos out of Git and ask before sending them to an external service. Start with seated idle and walking in both directions; ask once whether I want optional stand-up and sit-down transitions. Show me the character design and a GIF for each animation, and wait for my approval at each stage. Then build a separate app without replacing an existing one. If you lack image generation or Mac access, tell me what you can complete and what you cannot.
 ```
 
+## ☕ [Buy me a coffee](https://buymeacoffee.com/dizgioyunu)
+
+If DeskLoaf made your desktop a little cozier, you can buy me a coffee to help cover the costs of building and maintaining it. DeskLoaf is free to use, and support is always optional.
+
 ## Privacy and terms
 Do not submit personal reference photos or videos to this repository. If using an external tool to generate artwork, check what it uploads and retains. DeskLoaf is provided as-is; back up custom character inputs before rebuilding.
 
