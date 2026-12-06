@@ -1,7 +1,9 @@
 # DeskLoaf
 DeskLoaf is a native macOS desktop pet and a toolkit for making your own. Try Yoko, the included demo cat, or use the production skill to build a separate character.
 
-![Yoko walking](characters/yoko/previews/yoko_walk.gif)
+![Yoko and Molly sit above the Dock on a macOS desktop](docs/deskloaf-desktop.png)
+
+*Yoko (left) is included. Molly (right) is a custom character shown as an example.* [See Yoko walk](characters/yoko/previews/yoko_walk.gif).
 
 ## Try Yoko
 Requires macOS 13 or newer, Xcode Command Line Tools, and Python 3.10 or newer. On a Mac with those prerequisites, open Terminal in this folder:
