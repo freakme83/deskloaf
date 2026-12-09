@@ -1,6 +1,8 @@
 # DeskLoaf
 DeskLoaf is a native macOS desktop pet and a toolkit for making your own. Try Yoko, the included demo cat, or use the production skill to build a separate character.
 
+DeskLoaf was originally developed and tested for macOS. A community adaptation using C# and WPF has been reported to work on Windows 10 and 11. Character production methodology is platform-independent, but that Windows adaptation is experimental and is not an officially maintained runtime. See the [Windows packaging experience](docs/WINDOWS_PACKAGING.md) for its reported approach and limitations.
+
 ![Yoko the demo cat walking](characters/yoko/previews/yoko_walk.gif)
 
 ![Yoko and Molly sit above the Dock on a macOS desktop](docs/deskloaf-desktop.png)
@@ -63,6 +65,14 @@ If DeskLoaf made your desktop a little cozier, you can buy me a coffee to help c
 ## Feedback and contact
 
 Questions, feedback, or bug reports? Email [dizgi.oyunu@gmail.com](mailto:dizgi.oyunu@gmail.com).
+
+## Acknowledgments
+
+Special thanks to:
+
+- **Onur Öztürk and his cat Alex** — for pioneering the Windows adaptation of DeskLoaf, testing the workflow on a different platform, and sharing practical insights that helped improve the project.
+
+<img src="docs/alex-pixel-art.jpg" alt="Pixel art of Alex the cat" width="128">
 
 ## Privacy and terms
 Do not submit personal reference photos or videos to this repository. Keep reference files outside the repo checkout. If you share a reference with a cloud AI or image-generation tool, that service processes it. Check what the service uploads and retains before sharing. DeskLoaf is provided as-is; back up custom character inputs before rebuilding.

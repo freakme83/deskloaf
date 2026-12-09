@@ -64,6 +64,10 @@ Validate transparent alpha and clipping, frame registration, stable anatomy-spec
 
 The user gates are: identity brief approval → master approval → each individual animation approval → package/launch review. Provide GIF and validation findings at each animation gate. For package review, record a stable character ID for rebuilds, build into an isolated output directory, launch the resulting app for the user, and explain how to copy the bundle to Applications only after their approval. Do not overwrite their installed app. Record approved/rejected decisions, source and derivative checksums, commands, and limitations. Deliver the app bundle, editable character data, previews, and a short setup note; remove private photo references from the delivered package.
 
+#### Windows adaptation (optional)
+
+When a Windows target is requested, consult the [Windows packaging experience](docs/WINDOWS_PACKAGING.md). It records a community experiment, not a supported build path. Prefer adapting a runtime to approved character assets rather than changing those assets to fit a platform runtime. Keep the existing sprite preparation, anatomical scale, ground alignment, GIF preview, deterministic validation, and human review and approval steps. Platform-specific techniques are optional experience, not production requirements. Read the Windows note only for a Windows target; it is not part of the normal macOS workflow.
+
 ## Route B: maintain DeskLoaf
 
 Start with [AGENTS.md](AGENTS.md), [PROJECT_STATE.md](PROJECT_STATE.md), then follow the maintainer route in [REPO_MAP](REPO_MAP.md). Preserve approved assets, history, default Yoko build behavior, and M3.1 timing. Use focused checks and the documented sprite regression suite when pipeline or derivatives change. Keep changes isolated, verify the changed paths, and update project state for completed milestones or significant architecture changes. Do not merge without explicit approval.
