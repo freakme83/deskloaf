@@ -9,3 +9,4 @@ __pycache__/
 !/characters/*/references/.gitkeep
 
 .venv/
+.build-*/
